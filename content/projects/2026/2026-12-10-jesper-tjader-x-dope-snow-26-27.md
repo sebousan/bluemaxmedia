@@ -32,3 +32,9 @@ photos: []
 datas: []
 images: []
 ---
+
+Latest campaign for Dopesnow x Jesper TJader 26/27
+
+Strange tracks in the mountains. Sounds of metal. Sightings that vanish before anyone can get close. Åre has a new legend, and it rides a snowpark.
+
+The JT27 is Jesper’s pro model with Dope: his cut, his colors, inspired by the nature of Åre, tested by him.
