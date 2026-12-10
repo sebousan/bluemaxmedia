@@ -3,7 +3,7 @@ isIndex: false
 draft: false
 date: 2026-12-10T14:55:00
 weight: null
-title: Jsper Tjader x Dope Snow 26/27
+title: Jesper Tjader x Dope Snow 26/27
 description: ''
 projects_types: []
 projects_tags:
