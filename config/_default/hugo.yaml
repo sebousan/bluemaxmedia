@@ -15,3 +15,6 @@ pagination:
   pagerSize: 24
 removePathAccents: true
 timeout: 100000
+
+## TIME
+timeZone: Europe/Paris
