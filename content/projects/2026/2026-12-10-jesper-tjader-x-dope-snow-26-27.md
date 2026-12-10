@@ -15,7 +15,7 @@ projects_clients:
 projects_athletes:
   - jesper-tjäder
 image:
-  src: https://ucarecdn.com/63e1f179-8498-4c6d-a233-a14699cdd8e2/jesper_dope_lowres_R5L6336.jpg
+  src: https://ucarecdn.com/840c8163-4b1e-42d0-8f93-b40f542d1343/THUMBNAILJESPER.png
   alt: ''
 hover_video:
   mp4: ''
