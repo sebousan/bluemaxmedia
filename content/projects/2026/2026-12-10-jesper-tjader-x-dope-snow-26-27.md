@@ -3,7 +3,7 @@ isIndex: false
 draft: false
 date: 2026-12-10T14:52:00
 weight: 90
-title: Jesper Tjader x Dope Snow 26/27
+title: Jesper Tjader KIT 26/27
 description: ''
 projects_types:
   - commercial
@@ -30,7 +30,12 @@ video_embed_4: null
 video_embed_5: null
 photos: []
 datas: []
-images: []
+images:
+  - src: ''
+    alt: ''
+    credit: ''
+    legend: ''
+    half: false
 ---
 
 Latest campaign for Dopesnow x Jesper TJader 26/27
