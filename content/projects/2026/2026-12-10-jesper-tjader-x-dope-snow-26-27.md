@@ -19,7 +19,7 @@ image:
   alt: ''
 hover_video:
   mp4: ''
-  webm: ''
+  webm: https://ucarecdn.com/06fded4b-e058-4e60-b474-e80b230c38bd/THUMBNAIL_JT2627.webm
 video_embed:
   platform: youtube
   id: KDYcDip9I_4
