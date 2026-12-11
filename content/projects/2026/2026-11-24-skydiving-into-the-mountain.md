@@ -32,5 +32,20 @@ video_embed_4: null
 video_embed_5: null
 photos: []
 datas: []
-images: []
+images:
+  - src: https://ucarecdn.com/c79bcd53-9e2a-4136-8d52-991f9378384f/SITM3.png
+    alt: ''
+    credit: ''
+    legend: ''
+    half: false
+  - src: https://ucarecdn.com/ecdd474d-8e8f-4b09-95dc-42ae968d5ee8/SITM2.png
+    alt: ''
+    credit: ''
+    legend: ''
+    half: false
+  - src: https://ucarecdn.com/35823d3a-0e0d-413f-beff-34f63b90ffd2/SITM.png
+    alt: ''
+    credit: ''
+    legend: ''
+    half: false
 ---
