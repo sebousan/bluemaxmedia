@@ -49,3 +49,8 @@ images:
     legend: ''
     half: false
 ---
+
+Defying the boundary between sky and snow.
+
+
+Sebastian Alvarez combined four disciplines into one unique feat, jumping from a helicopter at 19,500 feet with a parachute and a snowboard, then descending the Andes Mountains to finish by leaping off a cliff in a wingsuit.
