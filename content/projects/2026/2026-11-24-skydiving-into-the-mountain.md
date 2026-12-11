@@ -24,7 +24,7 @@ hover_video:
   webm: ''
 video_embed:
   platform: ''
-  id: https://www.instagram.com/p/DgxUYr_o8W8/
+  id: /p/DgxUYr_o8W8/
   shorts: false
 video_embed_2: null
 video_embed_3: null
