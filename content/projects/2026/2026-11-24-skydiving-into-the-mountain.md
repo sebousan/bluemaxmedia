@@ -23,8 +23,8 @@ hover_video:
   mp4: https://ucarecdn.com/b8926795-dbd5-4eaf-b7d9-d6d9de1b75e4/THUMBNAIL_SITM.mp4
   webm: ''
 video_embed:
-  platform: ''
-  id: /p/DgxUYr_o8W8/
+  platform: youtube
+  id: LOVc69_W7lA
   shorts: false
 video_embed_2: null
 video_embed_3: null
