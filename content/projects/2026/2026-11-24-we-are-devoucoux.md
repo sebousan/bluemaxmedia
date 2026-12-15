@@ -29,9 +29,31 @@ video_embed_5: null
 photos: []
 datas: []
 images:
-  - src: ''
+  - src: https://ucarecdn.com/8df8016d-5a71-46b5-85ad-c11982a38af1/Plan%20de%20travail%2015.png
+    alt: ''
+    credit: ''
+    legend: ''
+    half: false
+  - src: https://ucarecdn.com/a9e63da5-f48d-4b32-8410-cb6bd351e952/BTSDE.png
+    alt: ''
+    credit: ''
+    legend: ''
+    half: false
+  - src: https://ucarecdn.com/a22cfb42-4d8b-42d5-98ea-abe45ff559af/BTSDEVOU.png
+    alt: ''
+    credit: ''
+    legend: ''
+    half: false
+  - src: https://ucarecdn.com/bb2c2bdd-d322-45ac-ac3d-942f6a9067b5/BTSDEV.png
+    alt: ''
+    credit: ''
+    legend: ''
+    half: false
+  - src: https://ucarecdn.com/2aab0dd1-f4a0-443a-8d4d-39b62a4c3069/BETSDEVO.png
     alt: ''
     credit: ''
     legend: ''
     half: false
 ---
+
+A tribute to the bond between horse and rider, shared across generations and disciplines, in the heart of the Basque Country.
