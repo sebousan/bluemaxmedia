@@ -27,25 +27,25 @@ video_embed_3: null
 video_embed_4: null
 video_embed_5: null
 photos:
-  - src: https://ucarecdn.com/9a36736b-80b9-4dcc-96cb-70d1e0eed7ef/2026-12-10-5795_roxa_leabouard_louisgarnier__lowres.jpg
-    alt: ''
-    credit: ''
-  - src: https://ucarecdn.com/e53b42dd-297b-4c77-a79c-d966f054eb21/2026-12-10-5849_roxa_leabouard_louisgarnier__lowres.jpg
-    alt: ''
-    credit: ''
   - src: https://ucarecdn.com/bbb2dc0f-c8aa-4117-9ca2-e7954b7610ad/2026-12-10-6931_roxa_leabouard_louisgarnier__lowres.jpg
     alt: ''
     credit: ''
   - src: https://ucarecdn.com/90cede49-b804-4fb2-aafc-ca31c91b7574/2026-12-10-7050_roxa_leabouard_louisgarnier__lowres.jpg
     alt: ''
     credit: ''
+  - src: https://ucarecdn.com/e0d00d95-9e00-4080-805f-7200f5273d0d/2026-12-10-6397_roxa_leabouard_louisgarnier__lowres.jpg
+    alt: ''
+    credit: ''
+  - src: https://ucarecdn.com/9a36736b-80b9-4dcc-96cb-70d1e0eed7ef/2026-12-10-5795_roxa_leabouard_louisgarnier__lowres.jpg
+    alt: ''
+    credit: ''
   - src: https://ucarecdn.com/42fccda6-50f9-4468-87ac-ba817135d478/2026-12-10-5783_roxa_leabouard_louisgarnier__lowres.jpg
     alt: ''
     credit: ''
-  - src: https://ucarecdn.com/69d2edad-4a0c-4bb3-97e0-7b4f23d8e82d/2026-12-10-6001_roxa_leabouard_louisgarnier__lowres.jpg
+  - src: https://ucarecdn.com/e53b42dd-297b-4c77-a79c-d966f054eb21/2026-12-10-5849_roxa_leabouard_louisgarnier__lowres.jpg
     alt: ''
     credit: ''
-  - src: https://ucarecdn.com/e0d00d95-9e00-4080-805f-7200f5273d0d/2026-12-10-6397_roxa_leabouard_louisgarnier__lowres.jpg
+  - src: https://ucarecdn.com/69d2edad-4a0c-4bb3-97e0-7b4f23d8e82d/2026-12-10-6001_roxa_leabouard_louisgarnier__lowres.jpg
     alt: ''
     credit: ''
   - src: https://ucarecdn.com/883dd408-d85e-4ec4-8051-0c6c92ccd431/2026-12-10-6100_roxa_leabouard_louisgarnier__lowres.jpg
