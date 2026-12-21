@@ -15,13 +15,8 @@ projects_athletes: []
 image:
   src: https://ucarecdn.com/b74fdd99-ac7d-48d0-ab99-e246235c5543/2026-12-10-5982_roxa_leabouard_louisgarnier__lowres.jpg
   alt: ''
-hover_video:
-  mp4: ''
-  webm: ''
-video_embed:
-  platform: ''
-  id: ''
-  shorts: false
+hover_video: null
+video_embed: null
 video_embed_2: null
 video_embed_3: null
 video_embed_4: null
