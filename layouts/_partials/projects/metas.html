@@ -5,7 +5,7 @@
     <dt>{{ i18n "projects_types.title" 1 }}</dt>
     <dd>
       {{ $projects_types := "projects/projects_types.html" }}
-      {{ if templates.Exists ( printf "partials/%s" $projects_types ) }}
+      {{ if templates.Exists ( printf "_partials/%s" $projects_types ) }}
         {{ partial $projects_types . }}
       {{ end }}
     </dd>

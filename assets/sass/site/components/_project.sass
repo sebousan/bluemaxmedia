@@ -1,8 +1,16 @@
 .project
+    // Since hugolify-theme-projects v2, .metas follows the link of the title
+    // and the title is a .title (.name in v1): the client goes back above the
+    // title, as in v1
     .metas
+        margin-top: var(--bs-card-spacer-y)
         p
             @include surtitle
-    .name
+    > .content
+        order: 1
+        &:has(+ .metas)
+            padding-top: 0
+    .title
         @include title
     a
         @media (prefers-reduced-motion: no-preference)
@@ -10,7 +18,7 @@
         @media (hover: hover) and (pointer: fine)
             &:hover
                 color: var(--bs-link-hover-color)
-        .name
+        .title
             text-decoration: none
     .media
         border-radius: $border-radius

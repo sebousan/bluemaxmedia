@@ -1,10 +1,18 @@
+// Two columns from md, on the children of .container as in v1: the heading and
+// the text of a block on the container grid, the whole .row of a large or
+// narrow one. Since hugolify-theme v2, .paragraph wraps the heading (header
+// .heading), the text and the cta inside the container.
 .block-paragraph
-    .container
+    &.block-container .paragraph,
+    &:not(.block-container) > .container
         @include media-breakpoint-up(md)
             align-items: center
             display: grid
             gap: $grid-gutter-width
             grid-template-columns: 1fr 1fr
+    // The bottom margin of the h2 in v1, where .heading has its own
+    .paragraph .heading
+        margin-bottom: $headings-margin-bottom
     .cta
         align-items: flex-start
         display: flex

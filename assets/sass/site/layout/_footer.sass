@@ -13,6 +13,13 @@ footer[role="contentinfo"]
         --bs-nav-link-font-size: .625rem
     .nav-social
         --bs-nav-link-font-size: 1rem
+    // From hugolify-theme v1: the footer keeps its markup (_partials/footer/),
+    // where hugolify-theme-bootstrap styles the .container.row of v2
+    .bottom
+        display: flex
+        flex-wrap: wrap
+        justify-content: space-between
+        padding-top: $grid-gutter-width
     .hugolify
         display: none
         font-size: .75rem
@@ -32,7 +39,8 @@ footer[role="contentinfo"]
         .information
             display: flex
             gap: 2rem
-            p + p
+            p + p,
+            p + .text
                 margin-top: 0
         .nav
             margin: 0

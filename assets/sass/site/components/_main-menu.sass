@@ -7,6 +7,12 @@
         @media (prefers-reduced-motion: no-preference)
             transition: all $global-transition
 
+    // header.modal.size: fullscreen of v1, centred as in v1: hugolify-theme v2
+    // no longer reads header.modal
+    .modal-dialog
+        @extend .modal-fullscreen
+        @extend .modal-dialog-centered
+
     @include media-breakpoint-down($navbar-expand)
         .modal-dialog
             display: flex

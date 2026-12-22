@@ -1,4 +1,4 @@
-<div class="container">
-  {{ partial "blocks/templates/editorial/content.html" . }}    
-  {{ partial "blocks/templates/editorial/media.html" . }}    
-</div>
+{{/* The section of the block opens the container since hugolify-theme v2,
+     and blocks/templates/editorial/content.html became commons/editorial/content.html */}}
+{{ partial "commons/editorial/content.html" . }}
+{{ partial "blocks/templates/editorial/media.html" . }}

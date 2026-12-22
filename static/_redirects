@@ -37,6 +37,15 @@ https://bluemaxmedia.netlify.app/*  https://www.bluemaxmedia.com/:splat  301!
 /red-bull-reshapes/                 /works/2021-reshapes/ 301
 /sata-groupaeon/                    /works/2023-aeon/ 301
 
+# --- 4. Hugo 0.172: a "/" in a project title now becomes "-" in its URL ---
+# Before the catch-all below, which would send them to the home page
+/works/2023-jesper-tjader-kit23/24/         /works/2023-jesper-tjader-kit23-24/      301
+/works/2024-jesper-tjader-kit-24/25/        /works/2024-jesper-tjader-kit-24-25/     301
+/works/2025-dope-campaign-25/26/            /works/2025-dope-campaign-25-26/         301
+/works/2025-jesper-tjader-kit-25/26/        /works/2025-jesper-tjader-kit-25-26/     301
+/works/2026-jesper-tjader-kit-26/27/        /works/2026-jesper-tjader-kit-26-27/     301
+/works/2026-s/pro-alpha-c-boa-campaign/     /works/2026-s-pro-alpha-c-boa-campaign/  301
+
 # --- 5. Nettoyage ---
 /category/* /works/                 301
 /* /                                301

@@ -1,5 +1,6 @@
 /*! purgecss start ignore */
-[class*="block-"]
+// .block since hugolify-theme v2: [class*="block-"] also matches .block-content
+.block
     @include padding-bottom($global-spacing)
     @include padding-top($global-spacing)
     .heading,

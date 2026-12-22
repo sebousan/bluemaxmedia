@@ -2,14 +2,18 @@
   
 {{- $desktop := site.Params.projects.thumbnail.desktop | default false -}}
 {{- $mobile := site.Params.projects.thumbnail.mobile | default false -}}
-{{- if .Scratch.Get "scrollsnap" -}}
+{{- /* The flags of the list on the page being rendered (hugolify-theme v2):
+       the Scratch of the listed page is shared by every list showing it, so
+       its values change from one build to the next */ -}}
+{{- $flags := partial "func/GetItemFlags.html" . -}}
+{{- if $flags.scrollsnap -}}
   {{- $mobile = site.Params.projects.thumbnail.scrollsnap | default site.Params.projects.thumbnail.scrollsnap -}}
 {{- end -}}
 {{- if .Scratch.Get "large" -}}
   {{- $desktop = site.Params.projects.thumbnail.desktop_large | default site.Params.thumbnail.desktop_large -}}
 {{- end -}}
 
-{{- $lazy := .Scratch.Get "lazy" | default true -}}
+{{- $lazy := $flags.lazy -}}
   
 <div class="media js-hover-video">
   {{- with .Params.hover_video }}

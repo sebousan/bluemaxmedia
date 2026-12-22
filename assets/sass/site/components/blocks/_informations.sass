@@ -8,7 +8,8 @@
             --bs-aspect-ratio: 75%
             border-radius: $border-radius
             padding: 0
-        .name
+        // .title and .text since hugolify-theme v2, .name and a bare p in v1
+        .title
             @include surtitle
-    .name + p
+    .title + .text p
         @include title

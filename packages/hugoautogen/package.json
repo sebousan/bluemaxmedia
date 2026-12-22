@@ -1,0 +1,12 @@
+{
+  "dependencies": {},
+  "devDependencies": {
+    "@fullhuman/postcss-purgecss": "^5",
+    "autoprefixer": "^10",
+    "postcss": "^8",
+    "postcss-cli": "^11"
+  },
+  "name": "hugoautogen",
+  "private": true,
+  "version": "0.1.0"
+}

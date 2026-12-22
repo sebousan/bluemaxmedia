@@ -1,0 +1,8 @@
+{{/* Markup of hugolify-theme v1, without the inner container of v2:
+     data/menu/secondary.yml of v1 is data/menu/footer/primary.yml */}}
+<div class="top">
+  {{ partialCached "footer/logo.html" . }}
+  {{ partialCached "footer/description.html" . }}
+  {{ partialCached "footer/information.html" . }}
+  {{ partial "nav/footer-primary.html" . }}
+</div>

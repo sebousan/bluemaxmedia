@@ -21,7 +21,9 @@
     figure,
     p
         margin-bottom: 0
-    .content
+    // The content of the page: since hugolify-theme v2, the links of the
+    // pagination between projects hold a .content too
+    .grid > .content
         display: grid
         gap: $grid-gutter-width
         &:has(.featured-video--shorts)
@@ -55,6 +57,19 @@
             @include media-breakpoint-up(md)
                 border-radius: $border-radius
                 overflow: hidden
+
+    // Since hugolify-theme v2, commons/image.html renders these images
+    // responsive (srcset, sizes="auto"): the heights of projects.photos and
+    // projects.images (params.yaml: x730 / x211, x402 / x201) no longer size
+    // them. v1 served the mobile size up to 576px.
+    .photos img
+        height: 211px
+        @include media-breakpoint-up(sm)
+            height: 730px
+    .images img
+        height: 201px
+        @include media-breakpoint-up(sm)
+            height: 402px
 
     .images
         .carousel
