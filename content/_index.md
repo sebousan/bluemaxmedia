@@ -14,7 +14,7 @@ hero:
   image: null
   video_embed:
     platform: youtube
-    id: 6mzTBLU2pVw
+    id: yTpA9Cl9ruM
     shorts: false
 blocks:
   - type: datas
