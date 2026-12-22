@@ -3,6 +3,9 @@ isPage: true
 draft: false
 title: Legal mentions
 description: ''
+image: null
+hero: null
+blocks: []
 ---
 
 By using this site, you acknowledge having read the provisions below and you agree to respect them. The legal notices indicated below may change, we invite you to consult them regularly.
@@ -41,4 +44,4 @@ This website was developed by {{< blank_link link="https://uncinq.dev" text="Un 
 
 **Photos**
 
-BlueMax Media
+BlueMax Media.
