@@ -8,8 +8,8 @@ github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000 h1:GZxx4Hc+y
 github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000/go.mod h1:mFberT6ZtcchrsDtfvJM7aAH2bDKLdOnruUHl0hlapI=
 github.com/hugolify/hugolify-admin/v2 v2.0.0-66 h1:6qjovM1puZWc4oWnOX8K4uRucboL7N7enIsdz0PvADU=
 github.com/hugolify/hugolify-admin/v2 v2.0.0-66/go.mod h1:lPDkZn5SuJ2zB96xU/kKH3gNWOovqgxutjgnBOin48M=
-github.com/hugolify/hugolify-theme-bootstrap v1.42.0 h1:9/WNmKmlN8kkFD1c4UdsBsqpOXpjStVMftFuiVFoGic=
-github.com/hugolify/hugolify-theme-bootstrap v1.42.0/go.mod h1:pkYnlkc5bsrtzdw96AGILn9pfVvyNpw6jhQEbEHEAsM=
+github.com/hugolify/hugolify-theme-bootstrap v1.42.1 h1:uH9hbK3JSsM5guNX6HiTyk6DdoBowhHZSUFApH+0IOI=
+github.com/hugolify/hugolify-theme-bootstrap v1.42.1/go.mod h1:pkYnlkc5bsrtzdw96AGILn9pfVvyNpw6jhQEbEHEAsM=
 github.com/hugolify/hugolify-theme-icons v1.9.0 h1:lhBYhKpvmF8yDjioEnEj/pRlvvO2tMgBY/5e/jm8vWs=
 github.com/hugolify/hugolify-theme-icons v1.9.0/go.mod h1:qH/RNcmaZI1oa+xoU2W2aGGG3d1b9JEAIT54jfA5ufs=
 github.com/hugolify/hugolify-theme-icons-bootstrap v1.0.0 h1:Nu5uL9/pm0yUZSmoAYnTWZe/NZ4bJuxS2X4R8lQZD2c=

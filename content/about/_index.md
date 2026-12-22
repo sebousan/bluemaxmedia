@@ -7,13 +7,15 @@ blocks:
   - type: paragraph
     title: Founded in 2015 with passion and technicity
     text: Built to operate in real action environments and capture authentic performance, and trusted by bold brands for its reliability, cultural understanding, and ability to deliver credible, high-impact stories in demanding conditions.
-    grid: container
+    ui:
+      grid: container
   - type: informations
     heading:
       surtitle: ''
       title: The founders
       text: ''
-    column: 4
+    ui:
+      column: 4
     items:
       - title: Business Manager + CGO
         text: Nicolas Roubin
@@ -28,7 +30,8 @@ blocks:
       surtitle: ''
       title: Our team
       text: ''
-    column: 4
+    ui:
+      column: 4
     items:
       - title: Editor
         text: Morgan Martin
@@ -75,6 +78,4 @@ blocks:
         icon: ''
         image: null
         cta: null
-    background: false
-slug: ''
 ---

@@ -8,7 +8,7 @@ require (
 	github.com/gohugoio/hugo-mod-bootstrap-scss/v5 v5.20300.20800 // indirect
 	github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000 // indirect
 	github.com/hugolify/hugolify-admin/v2 v2.0.0-66 // indirect
-	github.com/hugolify/hugolify-theme-bootstrap v1.42.0 // indirect
+	github.com/hugolify/hugolify-theme-bootstrap v1.42.1 // indirect
 	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
 	github.com/hugolify/hugolify-theme-icons-bootstrap v1.0.0 // indirect
 	github.com/hugolify/hugolify-theme-icons-lucide v1.0.0 // indirect
