@@ -9,6 +9,10 @@
         margin-bottom: -1rem
         margin-left: - $gutter-mobile
         margin-right: - $gutter-mobile
+    // The title of the text, in .paragraph > .heading since hugolify-theme v2,
+    // keeps the margin of the h2 of v1
+    .content .heading
+        margin-bottom: $headings-margin-bottom
     h2, p
         text-wrap: balance
     p:last-child

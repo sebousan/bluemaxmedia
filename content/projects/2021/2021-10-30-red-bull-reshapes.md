@@ -11,10 +11,9 @@ projects_tags:
   - sport
   - snowboard
 projects_clients:
-  - Prada
+  - prada
   - red-bull
 projects_athletes:
-  - Pierre Vaultier
   - pierre-vaultier
 image:
   src: https://ucarecdn.com/a1ba6528-31e8-4f1f-a6a4-9759e56efe37/THUMBNAIL_REDBULL_PRADA_RESHAPES.jpg

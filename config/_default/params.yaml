@@ -1,16 +1,25 @@
 _merge: deep
 
+# Icons: Bootstrap Icons, the names of v1
+icons:
+  set: bootstrap
+
+# CSS: preload the main stylesheet (replaces the v1 head/css.html override)
+css:
+  preload: true
+
 # Change menu to modal opening
+# header.modal.size (v1) is no longer read
 header:
+  expand: xl # same value as $navbar-expand
   layout: modal
-  modal:
-    size: fullscreen
 
 # Image
 logo:
   header: "/assets/images/logo-header.svg"
 hero:
-  cover: '1600x750'
+  cover:
+    desktop: '1600x750'
 image:
   desktop: "1296x"
   quality: lighter
@@ -37,9 +46,6 @@ blocks:
   informations:
     image:
       ratio: .75
-  figure:
-    full:
-      ratio: .375
 
 # JS
 animation: true
@@ -56,8 +62,7 @@ admin:
   # CMS
   cms: sveltiacms
   repo: sebousan/bluemaxmedia
-  # version: 0.206.1
-  version: 0.273.1
+  # version: Sveltia CMS 5.11 or later is required by admin v2, default "^5"
 
   # Auth
   auth:
@@ -82,11 +87,14 @@ admin:
 
     config:
       files:
-        - nav-primary
-        - nav-social
-        - nav-legal
         - footer
         - seo
+
+    menus:
+      files:
+        - nav-header-primary
+        - nav-social
+        - nav-legal
 
     indexes:
       enable: false
@@ -109,10 +117,6 @@ admin:
         - blocks
       nested:
         depth: 1
-      view:
-        node:
-          filename: _index.md
-          hideDirs: all
 
     projects:
       fields:
@@ -149,22 +153,6 @@ admin:
       
     projects_clients:
       enable: true
-      view:
-        node:
-          filename: _index.md
-          hideDirs: all
-
-    projects_tags:
-      view:
-        node:
-          filename: _index.md
-          hideDirs: all
-
-    projects_types:
-      view:
-        node:
-          filename: _index.md
-          hideDirs: all
 
     projects_athletes:
       enable: true
@@ -173,10 +161,6 @@ admin:
         - title_page
         - description
         - featured_image
-      view:
-        node:
-          filename: _index.md
-          hideDirs: all
     
   # blocks
   blocks:

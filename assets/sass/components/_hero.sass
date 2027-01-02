@@ -23,6 +23,11 @@
         margin-bottom: 0
         max-width: 100rem
         text-wrap: balance
+    // Image beside the title on ordinary pages: never wider than its column.
+    // Plain img selector, so PurgeCSS keeps it while no page uses .hero-media
+    img
+        height: auto
+        max-width: 100%
 
     &-with-cover
         overflow: hidden

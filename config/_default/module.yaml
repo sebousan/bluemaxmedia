@@ -1,6 +1,18 @@
 imports:
-  - path: github.com/hugolify/hugolify-theme-projects-tags
-  - path: github.com/hugolify/hugolify-theme-projects-types
-  - path: github.com/hugolify/hugolify-theme-projects
-  - path: github.com/hugolify/hugolify-theme
-  - path: github.com/hugolify/hugolify-admin
+  # Content
+  # -> Hugolify content types and taxonomies available https://www.hugolify.io/docs/sections/
+  - path: github.com/hugolify/hugolify-theme-projects-tags/v2
+  - path: github.com/hugolify/hugolify-theme-projects-types/v2
+  - path: github.com/hugolify/hugolify-theme-projects/v2
+
+  # Styling: before the core theme, its partials replace the native panel
+  # invokers of the core by the Bootstrap scripts
+  - path: github.com/hugolify/hugolify-theme-bootstrap # SASS and JS
+
+  # Core theme
+  - path: github.com/hugolify/hugolify-theme/v2
+  - path: github.com/hugolify/hugolify-theme-icons
+  - path: github.com/hugolify/hugolify-theme-icons-bootstrap # Bootstrap Icons, the names of v1
+
+  # CMS
+  - path: github.com/hugolify/hugolify-admin/v2

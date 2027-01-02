@@ -13,16 +13,15 @@ blocks:
         lang: ''
       - text: +33 06 88 86 76 42
         url: tel:+330688867642
-    grid: large
-  - type: informations
-    heading:
-      surtitle: ''
-      title: Meet Us
-      text: ''
-    column: 4
-    items:
-      - title: Briançon
-        text: 73 Route de Grenoble 05100 Briançon France
-        icon: ''
-slug: ''
+    ui:
+      grid: container
+  - type: paragraph
+    title: Meet Us
+    text: >-
+      **Briançon**
+      
+
+      73 Route de Grenoble 05100 Briançon France
+    ui:
+      grid: container
 ---

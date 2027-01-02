@@ -1,0 +1,9 @@
+{{/* One container for the whole footer, as in hugolify-theme v1: the site's SASS
+     lays .top and .bottom out on one row (assets/sass/site/layout/_footer.sass) */}}
+<footer role="contentinfo" id="footer">
+  <div class="container">
+    {{ partial "footer/top.html" . }}
+    {{ partial "footer/bottom.html" . }}
+    {{ partialCached "footer/credit-hugolify.html" . }}
+  </div>
+</footer>
