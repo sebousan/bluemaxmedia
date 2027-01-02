@@ -11,7 +11,6 @@ projects_tags:
   - advertisement
   - sport
   - car
-  - advertisement
 projects_clients:
   - cupra
 image:

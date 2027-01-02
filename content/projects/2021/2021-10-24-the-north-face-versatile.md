@@ -5,14 +5,13 @@ date: 2021-10-24T11:01:00
 title: Versatile
 description: ''
 projects_types:
-  - Documentaries
+  - documentaries
   - films
 projects_tags:
   - alpes
   - sport
   - ski
 projects_clients:
-  - The North Face
   - the-north-face
 projects_athletes:
   - sam-anthamatten

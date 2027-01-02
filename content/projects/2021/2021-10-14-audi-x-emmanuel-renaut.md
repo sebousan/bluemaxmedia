@@ -10,7 +10,7 @@ projects_tags:
   - car
   - clip
 projects_clients:
-  - Audi
+  - audi
 image:
   src: https://ucarecdn.com/c6fb47d0-8369-4592-bb48-359ebacfec2e/site-blue-max.jpg
   alt: ''

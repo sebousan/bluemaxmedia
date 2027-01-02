@@ -10,7 +10,7 @@ projects_tags:
   - sport
   - watches
 projects_clients:
-  - Alpina
+  - alpina
 image:
   src: https://ucarecdn.com/7e5e473d-1a12-4e27-ab7c-011399e347ef/THUMBNAIL_ALPINA_EXTREME_AUTOMATIC.jpg
   alt: ''

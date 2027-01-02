@@ -7,7 +7,7 @@ description: ''
 projects_types:
   - content
 projects_tags:
-  - Trail
+  - trail
 projects_clients:
   - salomon
 image:

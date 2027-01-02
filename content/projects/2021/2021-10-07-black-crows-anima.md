@@ -10,7 +10,7 @@ projects_tags:
   - ski
   - sport
 projects_clients:
-  - Black Crows
+  - black-crows
 image:
   src: https://ucarecdn.com/b0f1f7fb-f21b-4083-b2aa-27c9d3fc97e4/THUMBNAIL_BC_ANIMA.jpg
   alt: ''

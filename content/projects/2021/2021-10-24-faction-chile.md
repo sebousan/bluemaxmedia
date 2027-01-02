@@ -5,7 +5,7 @@ date: 2021-10-24T13:30:00
 title: Chile, Spirit of the Volcano
 description: ''
 projects_types:
-  - Documentaries
+  - documentaries
 projects_tags:
   - freestyle
   - ski

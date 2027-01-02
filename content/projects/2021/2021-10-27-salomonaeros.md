@@ -10,7 +10,7 @@ projects_tags:
   - clip
   - Photo
   - advertisement
-  - Running
+  - running
   - sport
 projects_clients:
   - salomon

@@ -12,7 +12,7 @@ projects_tags:
   - Skateboard
   - sport
 projects_clients:
-  - Alpina
+  - alpina
 projects_athletes:
   - Greg Ruhoff
 image:

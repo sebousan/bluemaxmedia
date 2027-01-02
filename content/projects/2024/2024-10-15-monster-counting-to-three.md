@@ -14,9 +14,9 @@ projects_tags:
   - x-games
   - Triple cork
 projects_clients:
-  - Monster
+  - monster
 projects_athletes:
-  - Megan Oldham
+  - megan-oldham
 image:
   src: https://ucarecdn.com/998e56de-b194-4b43-99d3-2556d8c280b0/THUMBNAIL_MONSTER_COUNTING_TO_THREE.jpg
   alt: ''

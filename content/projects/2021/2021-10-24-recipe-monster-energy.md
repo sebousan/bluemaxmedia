@@ -5,13 +5,12 @@ date: 2021-10-24T14:53:00
 title: Recipe
 description: ''
 projects_types:
-  - Documentaries
+  - documentaries
   - films
 projects_tags:
   - ski
   - sport
 projects_clients:
-  - Monster
   - monster
 projects_athletes:
   - coline-ballet-baz

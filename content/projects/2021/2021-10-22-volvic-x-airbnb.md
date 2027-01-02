@@ -9,8 +9,6 @@ projects_types:
 projects_tags:
   - advertisement
 projects_clients:
-  - Airbnb
-  - Volvic
   - airbnb
   - volvic
 image:

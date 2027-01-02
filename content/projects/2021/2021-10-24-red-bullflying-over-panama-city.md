@@ -14,7 +14,7 @@ projects_tags:
 projects_clients:
   - red-bull
 projects_athletes:
-  - Raphael Goberna
+  - raphael-goberna
 image:
   src: https://ucarecdn.com/32e373a5-f634-433f-b436-ae09c56d5934/THUMBNAIL_REDBULL_FLYING_OVER_PANAMA.jpg
   alt: ''

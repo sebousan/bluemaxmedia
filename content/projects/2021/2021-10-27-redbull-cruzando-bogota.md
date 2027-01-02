@@ -9,7 +9,6 @@ projects_types:
 projects_tags:
   - clip
   - sport
-  - Slackline
   - slackline
 projects_clients:
   - red-bull

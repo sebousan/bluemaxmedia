@@ -9,7 +9,7 @@ projects_types:
 projects_tags:
   - car
 projects_clients:
-  - Audi
+  - audi
 image:
   src: https://ucarecdn.com/1b647471-8502-4391-bc3e-25987f736592/THUMBNAIL_AUDI_AUDI A1_MODE_INTENSE_ACTIVÉ.jpg
   alt: ''

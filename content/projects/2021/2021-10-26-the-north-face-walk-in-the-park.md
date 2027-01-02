@@ -8,10 +8,10 @@ projects_types:
   - content
 projects_tags:
   - sport
-  - Running
-  - Trail
+  - running
+  - trail
 projects_clients:
-  - The North Face
+  - the-north-face
 image:
   src: https://ucarecdn.com/05629d20-6318-4c99-9584-7703d34c9b05/site-blue-max.jpg
   alt: ''

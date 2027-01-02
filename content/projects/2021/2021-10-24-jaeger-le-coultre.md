@@ -11,7 +11,6 @@ projects_tags:
   - Photo
   - watches
 projects_clients:
-  - Jaeger LeCoultre
   - jaeger-lecoultre
 image:
   src: https://ucarecdn.com/020ff692-9c57-4cc2-a9c3-9590ef53d986/THUMBNAIL_JAEGER_REVERSO_STORY.jpg

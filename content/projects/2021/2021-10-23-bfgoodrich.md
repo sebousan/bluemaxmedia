@@ -10,11 +10,10 @@ projects_tags:
   - car
   - bike
   - ski
-  - Wingsuit
-  - Kayak
+  - wingsuit
+  - kayak
   - speed-flying
 projects_clients:
-  - BFGoodrich
   - bfgoodrich
 image:
   src: https://ucarecdn.com/f95161e2-fecc-4002-8fce-5c966a253c1e/THUMBNAIL_BF_GOODRICH3.jpg

@@ -11,7 +11,7 @@ projects_tags:
   - watches
 projects_clients:
   - faction
-  - IWC
+  - iwc
 image:
   src: https://ucarecdn.com/0a8b9536-5ab3-432f-9073-abf953663756/THUMBNAIL_FACTION_SKI_X_IWC_SCHAFFHAUSEN.jpg
   alt: ''

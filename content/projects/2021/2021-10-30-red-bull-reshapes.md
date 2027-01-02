@@ -5,7 +5,7 @@ date: 2021-10-30T10:14:00
 title: Reshapes
 description: ''
 projects_types:
-  - Documentaries
+  - documentaries
   - content
 projects_tags:
   - sport

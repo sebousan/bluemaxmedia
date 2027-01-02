@@ -5,7 +5,7 @@ date: 2021-10-27T09:42:00
 title: Alta
 description: ''
 projects_types:
-  - Documentaries
+  - documentaries
   - films
 projects_tags:
   - freestyle

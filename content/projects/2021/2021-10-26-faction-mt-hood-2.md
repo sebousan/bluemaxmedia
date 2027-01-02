@@ -5,7 +5,7 @@ date: 2021-10-26T10:23:00
 title: Mt. Hood
 description: ''
 projects_types:
-  - Documentaries
+  - documentaries
 projects_tags:
   - freestyle
   - ski
