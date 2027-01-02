@@ -1,5 +1,0 @@
-{{ with .GetTerms "projects_clients" }}
-  {{ range . }}
-    <p><a href="{{ .Permalink }}">{{ partial "func/PrepareHTML.html" .Title }}</a></p>
-  {{ end }}
-{{ end }}

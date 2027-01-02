@@ -18,7 +18,8 @@ header:
 logo:
   header: "/assets/images/logo-header.svg"
 hero:
-  cover: '1600x750'
+  cover:
+    desktop: '1600x750'
 image:
   desktop: "1296x"
   quality: lighter
@@ -45,9 +46,6 @@ blocks:
   informations:
     image:
       ratio: .75
-  figure:
-    full:
-      ratio: .375
 
 # JS
 animation: true
