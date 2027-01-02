@@ -149,7 +149,7 @@ admin:
         - datas
         - images
         - body
-      summary: "{{date | date('YYYY')}} - {{title | upper}} - {{projects_clients.0}} {{projects_clients.1}}"
+      summary: "{{date | date('YYYY')}} - {{title | upper}} - {{projects_clients}}"
       
     projects_clients:
       enable: true
