@@ -1,7 +1,6 @@
 ---
 isIndex: false
 draft: false
-title: ROXA
-description: ''
-slug: ''
+title: Roxa
+noIndex: false
 ---
